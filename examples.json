@@ -1,0 +1,8 @@
+[
+  ["binance", "spot", {"symbol":"BTCUSDT","orderId":101,"status":"NEW","executedQty":"0"}],
+  ["binance", "futures", {"symbol":"ETHUSDT","orderId":102,"status":"FILLED","executedQty":"0.15"}],
+  ["bybit", "spot", {"symbol":"ETHUSDT","orderId":"103","orderStatus":"PartiallyFilled","cumExecQty":"0.03"}],
+  ["bybit", "futures", {"symbol":"BTCUSDT","orderId":"104","orderStatus":"Cancelled","cumExecQty":"0.001"}],
+  ["okx", "spot", {"instId":"BTC-USDT","ordId":"105","state":"filled","accFillSz":"0.007"}],
+  ["okx", "futures", {"instId":"ETH-USDT-SWAP","ordId":"106","state":"partially_filled","accFillSz":"3"}]
+]
