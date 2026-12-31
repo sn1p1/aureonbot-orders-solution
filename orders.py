@@ -59,7 +59,6 @@ _FORMATS = {
 def _parse_filled(value: str) -> Decimal:
     if not isinstance(value, str):
         raise ValueError("Filled quantity must be a string")
-    # Decimal silently removes underscores, even in strings such as "1__2".
     if "_" in value:
         raise ValueError(f"Invalid filled quantity: {value!r}")
     try:
